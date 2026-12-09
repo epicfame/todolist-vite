@@ -1,13 +1,8 @@
-import { useState } from "react";
-import "./App.css";
-import { Timer } from "./Timer";
+import React from "react";
+import { TodolistPage } from "./pages/TodolistPage";
 
-function App() {
-  return (
-    <>
-      <Timer label={"Cooking"} duration={5000} />
-    </>
-  );
+export class App extends React.Component {
+  render() {
+    return <TodolistPage />;
+  }
 }
-
-export default App;
